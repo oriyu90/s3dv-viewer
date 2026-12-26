@@ -20,4 +20,4 @@
 
 ## 関連リポジトリ
 - 研究リポジトリ: /Users/yuki/Places_M1/研究/S3DV_研究/apps/s3dv-viewer（ローカル、リモートなし）
-- 紹介サイト: oriyu90/studio-rizi (website/projects/s3dv-viewer/) → https://studio-rizi.pages.dev/projects/s3dv-viewer/
+- 紹介サイト: oriyu90/yukiorita (website/projects/s3dv-viewer/) → https://yukiorita.pages.dev/projects/s3dv-viewer/
